@@ -11,9 +11,9 @@ namespace irk_capture {
 static constexpr size_t BLE_NAME_MAX_LEN = 12;
 // 13 bytes; Keyboard puts the name in the scan response (29-byte budget),
 // not the single-UUID advertisement packet.
-static constexpr char KEYBOARD_DEFAULT_NAME[] = "Logitech K380";
+static constexpr char KEYBOARD_DEFAULT_NAME[] = "mikeHome IKG";
 // Used when no usable name is configured.
-static constexpr char DEFAULT_BLE_NAME[] = "IRK Capture";
+static constexpr char DEFAULT_BLE_NAME[] = "mikeHome IKG";
 
 // Generated name for "Refresh BLE Identity", e.g. "IRK HR 7F3A": 2-char
 // profile abbrev plus the active address's low two octets (matching the
